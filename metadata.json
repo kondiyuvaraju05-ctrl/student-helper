@@ -1,0 +1,6 @@
+{
+  "name": "Student Helper",
+  "description": "Offline academic management app for organizing weekly class timetables, chronological exam schedules, and academic reminders with local SQLite storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

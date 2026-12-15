@@ -1,0 +1,127 @@
+<resources>
+    <string name="app_name">Student Helper</string>
+    <string name="app_tagline">Your Daily Academic Companion</string>
+    <string name="splash_tap_hint">Tap anywhere to continue</string>
+
+    <!-- Navigation & Screen Titles -->
+    <string name="nav_home">Home</string>
+    <string name="nav_timetable">Timetable</string>
+    <string name="nav_exams">Exams</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_documentation">Project Doc</string>
+    <string name="screen_add_timetable">Add Class</string>
+    <string name="screen_add_exam">Add Exam</string>
+    <string name="screen_add_reminder">Add Reminder</string>
+    <string name="screen_documentation">Project Documentation</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_welcome_morning">Good morning, Student</string>
+    <string name="dashboard_welcome_afternoon">Good afternoon, Student</string>
+    <string name="dashboard_welcome_evening">Good evening, Student</string>
+    <string name="dashboard_subtitle">Organize classes, exams, and deadlines in one quiet space.</string>
+    <string name="dashboard_modules_header">Academic Modules</string>
+    <string name="dashboard_today_overview">Today at a Glance</string>
+    <string name="dashboard_timetable_desc">Weekly class schedule by weekday</string>
+    <string name="dashboard_exams_desc">Chronological upcoming examination tracker</string>
+    <string name="dashboard_reminders_desc">Assignments, tasks, and key deadlines</string>
+    <string name="dashboard_stat_classes_today">Classes Today</string>
+    <string name="dashboard_stat_upcoming_exams">Upcoming Exams</string>
+    <string name="dashboard_stat_active_reminders">Active Reminders</string>
+    <string name="dashboard_quick_actions">Quick Add</string>
+
+    <!-- Timetable -->
+    <string name="timetable_empty_title">No classes scheduled</string>
+    <string name="timetable_empty_desc">Add your subjects and lecture times for %1$s to build a clear daily schedule.</string>
+    <string name="timetable_add_cta">Add Class</string>
+    <string name="timetable_subject_label">Subject Name</string>
+    <string name="timetable_subject_placeholder">e.g., Data Structures &amp; Algorithms</string>
+    <string name="timetable_day_label">Day of Week</string>
+    <string name="timetable_start_time_label">Start Time</string>
+    <string name="timetable_end_time_label">End Time</string>
+    <string name="timetable_select_time">Select time</string>
+    <string name="timetable_save_button">Save to Timetable</string>
+    <string name="timetable_saved_toast">Class added to timetable</string>
+    <string name="timetable_deleted_toast">Class removed</string>
+
+    <!-- Exams -->
+    <string name="exams_empty_title">No upcoming exams</string>
+    <string name="exams_empty_desc">Record your examination subjects and dates. They will automatically sort chronologically.</string>
+    <string name="exams_add_cta">Add Exam</string>
+    <string name="exams_subject_label">Examination Subject</string>
+    <string name="exams_subject_placeholder">e.g., Operating Systems Midterm</string>
+    <string name="exams_date_label">Examination Date</string>
+    <string name="exams_select_date">Select exam date</string>
+    <string name="exams_save_button">Save Exam</string>
+    <string name="exams_saved_toast">Exam added to schedule</string>
+    <string name="exams_deleted_toast">Exam removed</string>
+
+    <!-- Reminders -->
+    <string name="reminders_empty_title">All caught up</string>
+    <string name="reminders_empty_desc">Add important assignment deadlines, lab submissions, or study goals so nothing slips through.</string>
+    <string name="reminders_add_cta">Add Reminder</string>
+    <string name="reminders_title_label">Reminder Title</string>
+    <string name="reminders_title_placeholder">e.g., Submit Software Engineering Report</string>
+    <string name="reminders_date_label">Reminder Date</string>
+    <string name="reminders_select_date">Select reminder date</string>
+    <string name="reminders_save_button">Save Reminder</string>
+    <string name="reminders_saved_toast">Reminder saved</string>
+    <string name="reminders_deleted_toast">Reminder deleted</string>
+
+    <!-- Validation & Common -->
+    <string name="error_subject_empty">Please enter a subject name.</string>
+    <string name="error_day_required">Please select a day of the week.</string>
+    <string name="error_start_time_required">Please choose a start time.</string>
+    <string name="error_end_time_required">Please choose an end time.</string>
+    <string name="error_end_before_start">End time must be later than start time.</string>
+    <string name="error_date_required">Please select a valid date.</string>
+    <string name="error_title_empty">Please enter a reminder title.</string>
+    <string name="action_back">Navigate back</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_share_doc">Share Doc</string>
+    <string name="action_copy_doc">Copy Full Doc</string>
+    <string name="doc_copied_toast">Complete project documentation copied to clipboard</string>
+    <string name="cd_app_logo">Student Helper application logo</string>
+    <string name="cd_dashboard_hero">Collegiate study desk illustration</string>
+    <string name="cd_empty_state">Academic planner empty state illustration</string>
+
+    <!-- Study Materials -->
+    <string name="nav_materials">Materials</string>
+    <string name="screen_materials">Study Materials</string>
+    <string name="screen_add_material">Upload Material</string>
+    <string name="screen_view_material">Material Viewer</string>
+    <string name="dashboard_materials_desc">PDFs, lecture notes, slides, and past papers</string>
+    <string name="dashboard_stat_materials">Study Files</string>
+    <string name="materials_empty_title">No study materials yet</string>
+    <string name="materials_empty_desc">Upload PDF textbooks, lecture slides, lab manuals, or photo notes to access them offline anytime.</string>
+    <string name="materials_add_cta">Upload PDF / File</string>
+    <string name="materials_pick_pdf_button">Choose PDF or Document</string>
+    <string name="materials_pick_photo_button">Choose Photo Note</string>
+    <string name="materials_title_label">Material Title</string>
+    <string name="materials_title_placeholder">e.g., Unit 2 Graph Algorithms Notes</string>
+    <string name="materials_subject_label">Subject</string>
+    <string name="materials_subject_placeholder">e.g., Data Structures</string>
+    <string name="materials_category_label">Category</string>
+    <string name="materials_save_button">Save Study Material</string>
+    <string name="materials_deleted_toast">Study material removed</string>
+    <string name="error_material_title_empty">Please enter a title for this study material.</string>
+    <string name="error_material_subject_empty">Please enter the subject name.</string>
+    <string name="error_material_file_required">Please select a PDF, document, or photo to upload.</string>
+    <string name="action_open_external">Open in External App</string>
+    <string name="action_share_file">Share File</string>
+
+    <!-- Exam & Reminder Times and Notifications -->
+    <string name="exams_time_label">Examination Time</string>
+    <string name="reminders_time_label">Reminder Time</string>
+    <string name="notifications_banner_title">Enable Notifications</string>
+    <string name="notifications_banner_desc">Allow notifications so Student Helper notifies you at the exact time you set.</string>
+    <string name="notifications_enable_button">Allow</string>
+    <string name="notifications_scheduled_note">A notification will be scheduled automatically for the exact date and time you set.</string>
+    <string name="notifications_exam_scheduled_note">A notification will be scheduled automatically for the exact exam date and time you set.</string>
+    <string name="screen_edit_reminder">Edit Reminder</string>
+    <string name="reminders_update_button">Update Reminder</string>
+    <string name="error_past_date_time">Please choose a future date and time.</string>
+    <string name="action_edit">Edit</string>
+</resources>
